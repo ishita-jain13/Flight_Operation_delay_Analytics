@@ -1,0 +1,6 @@
+,average_delay,records_available,total_delay_minutes
+carrier_delay_minutes,23.06490603526782,72474,1671606.0
+weather_delay_minutes,3.3200044153765487,72474,240614.0
+nas_delay_minutes,15.13186798024119,72474,1096667.0
+security_delay_minutes,0.09036344068217568,72474,6549.0
+late_aircraft_delay_minutes,30.44835389243039,72474,2206714.0

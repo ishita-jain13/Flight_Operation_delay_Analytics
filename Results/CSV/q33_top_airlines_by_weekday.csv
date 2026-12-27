@@ -1,0 +1,22 @@
+"day_of_week","airline_name","avg_delay","airline_rank"
+"Friday","Southwest Airlines Co.",19.86,1
+"Friday","Frontier Airlines Inc.",19.35,2
+"Friday","American Airlines Inc.",18.04,3
+"Monday","Frontier Airlines Inc.",30.40,1
+"Monday","PSA Airlines Inc.",20.75,2
+"Monday","American Airlines Inc.",19.60,3
+"Saturday","American Airlines Inc.",17.45,1
+"Saturday","PSA Airlines Inc.",14.32,2
+"Saturday","Frontier Airlines Inc.",14.24,3
+"Sunday","Frontier Airlines Inc.",24.51,1
+"Sunday","American Airlines Inc.",20.56,2
+"Sunday","Republic Airline",19.64,3
+"Thursday","Frontier Airlines Inc.",19.80,1
+"Thursday","American Airlines Inc.",19.49,2
+"Thursday","Southwest Airlines Co.",19.29,3
+"Tuesday","Frontier Airlines Inc.",17.56,1
+"Tuesday","PSA Airlines Inc.",15.71,2
+"Tuesday","American Airlines Inc.",14.69,3
+"Wednesday","American Airlines Inc.",15.41,1
+"Wednesday","Envoy Air",14.97,2
+"Wednesday","Southwest Airlines Co.",13.42,3

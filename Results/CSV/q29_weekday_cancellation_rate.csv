@@ -1,0 +1,8 @@
+"day_of_week","total_flights","cancelled_flights","cancellation_percentage"
+"Friday",46856,913,1.95
+"Saturday",41362,605,1.46
+"Thursday",46742,675,1.44
+"Sunday",47270,589,1.25
+"Wednesday",43039,417,0.97
+"Monday",47131,451,0.96
+"Tuesday",42227,323,0.76
